@@ -75,8 +75,8 @@ def banner():
     y += 24
 
     f_sot = font(FR, 31)
-    for riga in a_capo(d, 'Tutta la formazione per lavorare con Genya e due certificazioni: '
-                          'Contabilità e Bilancio, Dichiarativi.', f_sot, w_testo):
+    for riga in a_capo(d, 'Tutta la formazione per lavorare con Genya e due test di verifica '
+                          'competenze: Contabilità e Bilancio, Dichiarativi.', f_sot, w_testo):
         d.text((x, y), riga, font=f_sot, fill=GRIGIO)
         y += 38
     y += 26
@@ -84,7 +84,7 @@ def banner():
     voci = [
         ('wkicon_learning-digital.png', 'Percorso formativo', 'i video che sbloccano il test'),
         ('wkicon_file-video.png', 'Approfondimenti', 'da guardare quando ti servono'),
-        ('wkicon_certificate.png', '2 certificazioni', 'scegli da quale iniziare'),
+        ('wkicon_laptop-checks.png', '2 test di verifica', 'scegli da quale iniziare'),
     ]
     f_vb, f_vr = font(FB, 31), font(FR, 31)
     for nome, forte, resto in voci:
@@ -105,7 +105,7 @@ def banner():
     d.text((x + 38, y + 17), testo, font=f_btn, fill=BIANCO)
     print('fine contenuto y =', y + 70, 'su', H)
 
-    img.save('/home/claude/banner/banner-percorso-formativo-genya.jpg', quality=92)
+    img.save('/home/claude/academyassets/assets/img/genya/banner-percorso-formativo-genya.jpg', quality=92)
 
 
 def fascia(titolo, nome_icona, file):
@@ -118,9 +118,9 @@ def fascia(titolo, nome_icona, file):
     f = font(FB, 64)
     d.text((136, 28), titolo, font=f, fill=NERO)
     d.line([(0, H - 2), (W, H - 2)], fill=(222, 226, 230), width=2)
-    img.save('/home/claude/banner/' + file, quality=92)
+    img.save('/home/claude/academyassets/assets/img/genya/' + file, quality=92)
 
 
 banner()
-fascia('Percorso formativo e certificazioni', 'wkicon_learning-digital.png', 'fascia-percorso.jpg')
+fascia('Percorso formativo e test di verifica competenze', 'wkicon_learning-digital.png', 'fascia-percorso.jpg')
 fascia('Contenuti in evidenza', 'wkicon_file-video.png', 'fascia-evidenza.jpg')
